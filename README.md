@@ -6,6 +6,16 @@ Grant Proposal & Checklist: Review NSFC application requirements, flag missing a
 
 ![Grant Proposal & Checklist · GrantProof — local example with English captions](https://www.zhiyuanv.com/gifs/demo-grantproof-en.gif)
 
+## Try it in DeepSeek Harness
+
+The example evaluates one proposal against ten checks. Two conditions still need confirmation.
+
+[See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-grantproof-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=grantproof) · [Grant applications](https://www.zhiyuanv.com/en/deepseek-harness-funding-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=grantproof) · [Practice files](https://www.zhiyuanv.com/assets/harness/grantproof-example.zip)
+
+示例读取 1 份申请书，运行 10 项检查，仍有 2 项条件待确认。
+
+[操作教程](https://www.zhiyuanv.com/deepseek-harness-grantproof-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=grantproof) · [科研项目申报](https://www.zhiyuanv.com/deepseek-harness-funding-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=grantproof) · [练习包](https://www.zhiyuanv.com/assets/harness/grantproof-example.zip)
+
 ## Install
 
 For DeepSeek Harness Web, run this in a terminal, then restart the host.
