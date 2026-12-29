@@ -1,5 +1,9 @@
 # GrantProof
 
+## 0.1.2
+
+Open the plugin from a new right sidebar tab in DeepSeek Harness. Fix the blocked desktop panel and link the practice files.
+
 ## 0.1.1
 
 Grant Proposal & Checklist: Review NSFC application requirements, flag missing attachments and conflicting years in Word and PDF drafts. Export a review checklist. Files are processed locally.
