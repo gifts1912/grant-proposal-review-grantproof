@@ -1,0 +1,92 @@
+{
+  "name": "dsh-grant-proposal-review-grantproof",
+  "version": "0.1.1",
+  "description": "Grant Proposal & Checklist: Review NSFC application requirements, flag missing attachments and conflicting years in Word and PDF drafts. Export a review checklist. Files are processed locally.",
+  "homepage": "https://zhiyuanv.com/grantproof.html",
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/grant-proposal-review-grantproof.git"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "Grant Proposal",
+    "基金申请书检查",
+    "grant",
+    "proposal",
+    "grantproof",
+    "基金申请",
+    "基金申请书",
+    "基金标书",
+    "国自然",
+    "基金申报",
+    "形式审查",
+    "基金形式审查",
+    "申请书检查",
+    "项目申请书",
+    "NSFC",
+    "grant proposal",
+    "grant review",
+    "grant application",
+    "grant checklist",
+    "proposal check",
+    "grant compliance",
+    "proposal review",
+    "grant writing",
+    "grant-review",
+    "grant-application",
+    "nsfc",
+    "grant-writing",
+    "checklist",
+    "proposal-review",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp",
+    "mcp-server",
+    "vscode",
+    "claude-code",
+    "cursor",
+    "codex",
+    "local-first"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "LICENSE.md",
+    "icon.png",
+    "host.js",
+    "client.js",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

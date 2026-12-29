@@ -1,0 +1,14 @@
+{
+  "name": "grantproof",
+  "version": "0.1.1",
+  "description": "Grant Proposal & Checklist: Review NSFC application requirements, flag missing attachments and conflicting years in Word and PDF drafts. Export a review checklist. Files are processed locally.",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/grantproof.html",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "repository": "https://github.com/gifts1912/grant-proposal-review-grantproof",
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/"
+}
