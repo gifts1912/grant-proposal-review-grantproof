@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/grantproof",
   "title": "Grant Proposal & Checklist · GrantProof",
   "description": "Grant Proposal & Checklist — Select applicable rules",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "websiteUrl": "https://zhiyuanv.com/grantproof.html",
   "repository": {
     "url": "https://github.com/gifts1912/grant-proposal-review-grantproof",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "grant-proposal-review-grantproof-mcp",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "transport": {
         "type": "stdio"
       },

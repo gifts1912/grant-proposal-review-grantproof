@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "grant-proposal-review-grantproof-mcp@0.1.4",
+        "grant-proposal-review-grantproof-mcp@0.1.5",
         "mcp"
       ]
     }

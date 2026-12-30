@@ -1,6 +1,6 @@
 {
   "name": "dsh-grant-proposal-review-grantproof",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Grant Proposal & Checklist: Review NSFC application requirements, flag missing attachments and conflicting years in Word and PDF drafts. Export a review checklist. Files are processed locally.",
   "homepage": "https://zhiyuanv.com/grantproof.html",
   "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
